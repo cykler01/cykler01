@@ -4,7 +4,7 @@
 
 I bridge the gap between hardware and software, specializing in everything from custom mechanical keyboards and 3D printing to Python-based Discord bots and Rust terminal applications.
 
-My main current focus is backend, devops and networking, mainly relating to server maintenance, software deployment, development streamlining and network security.
+My current focus is a mix of backend, devops and networking — server maintenance, software deployment, development streamlining and network security — plus desktop ricing (Hyprland + Caelestia/Quickshell) and Rust terminal tooling.
 
 ---
 
@@ -111,9 +111,10 @@ My main current focus is backend, devops and networking, mainly relating to serv
 ### 🛠️ Specialties & Tech
 
 - **Backend & Tools:** Python (Discord bots), Rust (CLI tools), C++ (Low-level/Hardware).
+- **Desktop:** Hyprland + Caelestia ricing, QML/Quickshell shell customization, fish & starship.
 - **Web:** SvelteKit (Portfolio), HTML/CSS/JS.
 - **Hardware:** 3D Printing, Mechanical Keyboards (Pi Pico/Macros), Soldering.
-- **Key Projects:** [cyklerbot](https://discord.com/oauth2/authorize?client_id=1244899269555654686) · [TurboPad](https://makerworld.com/en/models/1582510-turbopad-macro-pad-with-rotary-encoder-pi-pico) · [CSTimer TUI](https://github.com/CYKLER01/cstimertui)
+- **Key Projects:** [cykler-caelestia](https://github.com/CYKLER01/cykler-caelestia) · [dotfiles](https://github.com/cykler01/dotfiles) · [cyklerbot](https://discord.com/oauth2/authorize?client_id=1244899269555654686) · [TurboPad](https://makerworld.com/en/models/1582510-turbopad-macro-pad-with-rotary-encoder-pi-pico) · [CSTimer TUI](https://github.com/CYKLER01/cstimertui)
 
 ---
 
