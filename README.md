@@ -2,13 +2,13 @@
 
 **Electronics Enthusiast & Software Developer**
 
-I bridge the gap between hardware and software, specializing in everything from custom mechanical keyboards and 3D printing to Python-based Discord bots and Rust terminal applications.
+I work with both software and hardware, specializing in everything from custom mechanical keyboards and 3D printing to Python-based Discord bots and Rust terminal applications and Linux components and shells.
 
-My current focus is a mix of backend, devops and networking — server maintenance, software deployment, development streamlining and network security — plus desktop ricing (Hyprland + Caelestia/Quickshell) and Rust terminal tooling.
+Im currently working on my Linux shell based on Caelestia and quickshell, added with a mix of backend, devops and networking, server maintenance, software deployment, development streamlining and network security and Rust terminal tooling.
 
 ---
 
-### 🛠️ Tools & Technologies
+### Tools & Technologies
 
 #### Core Stack
 <table>
@@ -59,7 +59,7 @@ My current focus is a mix of backend, devops and networking — server maintenan
 </table>
 
 <details>
-  <summary><b>Other Tools & Technologies Disclosure</b></summary>
+  <summary><b>Other Tools</b></summary>
   <br/>
   <table>
     <tr>
@@ -95,7 +95,7 @@ My current focus is a mix of backend, devops and networking — server maintenan
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=CYKLER01&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="150" />
@@ -108,7 +108,7 @@ My current focus is a mix of backend, devops and networking — server maintenan
 
 ---
 
-### 🛠️ Specialties & Tech
+### Specialties & Tech
 
 - **Backend & Tools:** Python (Discord bots), Rust (CLI tools), C++ (Low-level/Hardware).
 - **Desktop:** Hyprland + Caelestia ricing, QML/Quickshell shell customization, fish & starship.
