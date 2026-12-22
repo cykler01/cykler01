@@ -95,19 +95,6 @@ Im currently working on my Linux shell based on Caelestia and quickshell, added 
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CYKLER01&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CYKLER01&layout=compact&theme=tokyonight" alt="Top Languages" height="150" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CYKLER01&theme=tokyonight" alt="GitHub Streak" height="150" />
-</div>
-
-[![cykler's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=CYKLER01&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
----
-
 ### Specialties & Tech
 
 - **Backend & Tools:** Python (Discord bots), Rust (CLI tools), C++ (Low-level/Hardware).
