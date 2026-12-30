@@ -108,5 +108,5 @@ Im currently working on my Linux shell based on Caelestia and quickshell, added 
 ### 📪 Connect with Me
 
 - 🌐 [cykler.dev](https://cykler.dev)
-- 📧 [cykler.dev@proton.me](mailto:cykler.dev@proton.me)
+- 📧 [cykler.dev@proton.me](mailto:cykler@cykler.dev)
 - 💬 cykler on discord
