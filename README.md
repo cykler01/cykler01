@@ -99,9 +99,7 @@ Im currently working on my Linux shell based on Caelestia and quickshell, added 
 
 - **Backend & Tools:** Python (Discord bots), Rust (CLI tools), C++ (Low-level/Hardware).
 - **Desktop:** Hyprland + Caelestia ricing, QML/Quickshell shell customization, fish & starship.
-- **Web:** SvelteKit (Portfolio), HTML/CSS/JS.
 - **Hardware:** 3D Printing, Mechanical Keyboards (Pi Pico/Macros), Soldering.
-- **Key Projects:** [cykler-caelestia](https://github.com/CYKLER01/cykler-caelestia) · [dotfiles](https://github.com/cykler01/dotfiles) · [cyklerbot](https://discord.com/oauth2/authorize?client_id=1244899269555654686) · [TurboPad](https://makerworld.com/en/models/1582510-turbopad-macro-pad-with-rotary-encoder-pi-pico) · [CSTimer TUI](https://github.com/CYKLER01/cstimertui)
 
 ---
 
