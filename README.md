@@ -63,32 +63,18 @@ Im currently working on my Linux shell based on Caelestia and quickshell, added 
   <br/>
   <table>
     <tr>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino"/><br>Arduino</td>
       <td align="center" width="96"><img src="https://skillicons.dev/icons?i=svelte" width="48" height="48" alt="Svelte"/><br>SvelteKit</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#"/><br>C#</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=debian" width="48" height="48" alt="Debian"/><br>Debian</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="Ubuntu"/><br>Ubuntu</td>
+      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=obsidian" width="48" height="48" alt="Obsidian"/><br>Obsidian</td>
+      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python"/><br>Python</td>
+      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite"/><br>SQLite</td>
+      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"/><br>TS</td>
     </tr>
     <tr>
       <td align="center" width="96"><img src="https://skillicons.dev/icons?i=windows" width="48" height="48" alt="Windows"/><br>Windows</td>
       <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"/><br>Git</td>
       <td align="center" width="96"><img src="https://skillicons.dev/icons?i=grafana" width="48" height="48" alt="Grafana"/><br>Grafana</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=kali" width="48" height="48" alt="Kali"/><br>Kali</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vim" width="48" height="48" alt="Vim"/><br>Vim</td>
-    </tr>
-    <tr>
       <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux"/><br>Linux</td>
       <td align="center" width="96"><img src="https://skillicons.dev/icons?i=lua" width="48" height="48" alt="Lua"/><br>Lua</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mint" width="48" height="48" alt="Mint"/><br>Mint</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=npm" width="48" height="48" alt="npm"/><br>npm</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code"/><br>VS Code</td>
-    </tr>
-    <tr>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=obsidian" width="48" height="48" alt="Obsidian"/><br>Obsidian</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python"/><br>Python</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=raspberrypi" width="48" height="48" alt="Pi Pico"/><br>Pi Pico</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite"/><br>SQLite</td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"/><br>TS</td>
     </tr>
   </table>
 </details>
@@ -98,12 +84,12 @@ Im currently working on my Linux shell based on Caelestia and quickshell, added 
 ### Specialties & Tech
 
 - **Backend & Tools:** Python (Discord bots), Rust (CLI tools), C++ (Low-level/Hardware).
-- **Desktop:** Hyprland + Caelestia ricing, QML/Quickshell shell customization, fish & starship.
-- **Hardware:** 3D Printing, Mechanical Keyboards (Pi Pico/Macros), Soldering.
+- **Desktop:** Hyprland + novae ricing, QML/Quickshell/C++ shell customization.
+- **Hardware:** 3D Printing, Mechanical Keyboards (Pi Pico/Macros/ESP), Soldering.
 
 ---
 
-### 📪 Connect with Me
+###  Connect with Me
 
 - 🌐 [cykler.dev](https://cykler.dev)
 - 📧 [cykler.dev@proton.me](mailto:cykler@cykler.dev)
